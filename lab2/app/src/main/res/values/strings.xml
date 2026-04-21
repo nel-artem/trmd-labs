@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="Logo_text">Калькулятор</string>
+    <string name="first_field">Перше число</string>
+    <string name="second_field">Друге число</string>
+    <string name="button_text">Додати числа</string>
+</resources>
